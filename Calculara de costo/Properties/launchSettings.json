@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Calculara de costo": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
